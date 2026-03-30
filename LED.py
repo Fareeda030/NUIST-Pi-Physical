@@ -1,3 +1,7 @@
+##Name:Chen LeXin & Xia Lin
+##Date:2026.03.30
+##Using the python code to control the LED's on and off
+
 import RPi.GPIO as GPIO
 import time
 GPIO.setmode(GPIO.BCM)
